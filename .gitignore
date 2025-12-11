@@ -1,0 +1,9 @@
+# Ignorar la carpeta del entorno virtual
+venv/
+
+# Archivos específicos de Python
+__pycache__/
+*.pyc
+
+# Archivos temporales de VSC
+.vscode/
